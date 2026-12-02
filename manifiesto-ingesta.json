@@ -1,0 +1,52 @@
+{
+  "archivos": {
+    "README.md": {
+      "size": 42,
+      "mtime": 1796228716.397
+    },
+    "arquitectura.md": {
+      "size": 1740,
+      "mtime": 1796228809.051
+    },
+    "cursograma.md": {
+      "size": 619,
+      "mtime": 1796228809.054
+    },
+    "der.md": {
+      "size": 1559,
+      "mtime": 1796228809.052
+    },
+    "secuencia.md": {
+      "size": 915,
+      "mtime": 1796228809.053
+    },
+    "roadmap.md": {
+      "size": 1345,
+      "mtime": 1796228809.056
+    },
+    "01_ANALISIS_FUNCIONAL.md": {
+      "size": 12499,
+      "mtime": 1796228716.405
+    },
+    "02_GUIA_INSTALACION.md": {
+      "size": 13150,
+      "mtime": 1796228716.405
+    },
+    "03_MANUAL_USUARIO.md": {
+      "size": 12985,
+      "mtime": 1796228716.405
+    },
+    "04_DER_ARQUITECTURA_DATOS.md": {
+      "size": 15447,
+      "mtime": 1796228716.405
+    },
+    "05_QUE_ESTA_HECHO_Y_QUE_FALTA.md": {
+      "size": 5795,
+      "mtime": 1796228716.405
+    },
+    "06_GLOSARIO.md": {
+      "size": 6832,
+      "mtime": 1796228716.405
+    }
+  }
+}

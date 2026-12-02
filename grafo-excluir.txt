@@ -1,0 +1,10 @@
+# Catálogos generados por `documentar` (miles de firmas/constantes en lista): son material de consulta,
+# no texto con relaciones. Trababan la extracción del modelo local (respuesta sin fin en un chunk).
+entregables/BIBLIOTECA_FUNCIONES.md
+entregables/BIBLIOTECA_VARIABLES.md
+entregables/VERSIONES.md
+documentacion/BIBLIOTECA_FUNCIONES.md
+documentacion/BIBLIOTECA_VARIABLES.md
+documentacion/VERSIONES.md
+entregables/INDICE_PROGRAMAS.md
+documentacion/INDICE_PROGRAMAS.md
