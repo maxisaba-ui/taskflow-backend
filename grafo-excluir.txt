@@ -8,3 +8,6 @@ documentacion/BIBLIOTECA_VARIABLES.md
 documentacion/VERSIONES.md
 entregables/INDICE_PROGRAMAS.md
 documentacion/INDICE_PROGRAMAS.md
+# Inventario de datos generado por `documentar`: catálogo de entidades, va a docs, no al grafo (trababa al modelo local)
+entregables/INVENTARIO_DATOS.md
+documentacion/INVENTARIO_DATOS.md
